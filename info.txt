@@ -1,0 +1,6 @@
+This is s repository that practice git hub basics
+commit
+push 
+create branches
+merge branches
+resolve merge conflicts
